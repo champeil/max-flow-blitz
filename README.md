@@ -1,5 +1,7 @@
 # Max-Flow Blitz — exact 64-network solver
 
+![Max-Flow Blitz](docs/intro.png)
+
 A reusable, exact maximum-flow solver in one Python file (standard
 library only), built to the make.fun "Max-Flow Blitz: Fastest
 64-Network Solver" brief
